@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE RADIOLOGY HUB - AIIMS & RRB PREPARATION MODULE-3</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-primary {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #06b6d4 100%);
+        }
+        .gradient-secondary {
+            background: linear-gradient(135deg, #7c3aed 0%, #a855f7 50%, #ec4899 100%);
+        }
+        .card-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.6s;
+        }
+        .card-3d:hover {
+            transform: rotateY(5deg) rotateX(5deg) translateZ(20px);
+        }
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+        }
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .quiz-card {
+            background: linear-gradient(145deg, #ffffff, #f8fafc);
+            border: 2px solid transparent;
+            background-clip: padding-box;
+        }
+        .quiz-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: inherit;
+            padding: 2px;
+            background: linear-gradient(45deg, #3b82f6, #8b5cf6, #ec4899);
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask-composite: exclude;
+        }
+        .section-icon {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 min-h-screen">
+    <!-- Navigation -->
+    <nav class="gradient-primary text-white shadow-2xl sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-4">
+                    <div class="text-3xl font-bold floating">🏥 THE RADIOLOGY HUB</div>
+                    <div class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm font-semibold backdrop-blur-sm">
+                        AIIMS & RRB PREPARATION MODULE-3
+                    </div>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <button onclick="showSection('home')" class="hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded-lg transition-all">Home</button>
+                    <button onclick="showSection('quizzes')" class="hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded-lg transition-all">Module</button>
+                    <button onclick="showSection('leaderboard')" class="hover:bg-white hover:bg-opacity-20 px-4 py-2 rounded-lg transition-all">Leaderboard</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Author Credit Banner -->
+    <div class="gradient-secondary text-white py-3 text-center text-sm font-medium">
+        <p>🎯 Created by <strong>Soumya Prakash Sarangi</strong>, Radiographer, VSS Medical College | 📱 Instagram: <strong>@I_am_soumya99</strong> | 📢 Telegram: <strong>THE RADIOLOGY HUB</strong></p>
+    </div>
+
+    <!-- Home Section -->
+    <div id="home" class="section">
+        <!-- Hero Section -->
+        <div class="relative overflow-hidden">
+            <div class="gradient-primary text-white py-24">
+                <div class="max-w-7xl mx-auto px-4 text-center relative z-10">
+                    <h1 class="text-6xl font-bold mb-6 floating">AIIMS & RRB MODULE-3</h1>
+                    <p class="text-2xl mb-8 max-w-4xl mx-auto opacity-90">Advanced radiology preparation with 100 challenging questions across 5 specialized domains. Test your expertise and excel in competitive exams!</p>
+                    <div class="flex justify-center space-x-6">
+                        <button onclick="showSection('quizzes')" class="bg-white text-blue-600 px-10 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition-all transform hover:scale-105 shadow-xl">
+                            🚀 Start Module-3
+                        </button>
+                        <button class="border-2 border-white text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-white hover:text-blue-600 transition-all transform hover:scale-105">
+                            📚 Study Guide
+                        </button>
+                    </div>
+                </div>
+                <!-- Floating Elements -->
+                <div class="absolute top-20 left-10 text-6xl opacity-20 floating">🔬</div>
+                <div class="absolute top-40 right-20 text-5xl opacity-20 floating" style="animation-delay: 1s;">🩻</div>
+                <div class="absolute bottom-20 left-20 text-4xl opacity-20 floating" style="animation-delay: 2s;">⚙️</div>
+            </div>
+        </div>
+
+        <!-- Module Overview -->
+        <div class="py-20">
+            <div class="max-w-7xl mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-4 text-gray-800">Module-3 Advanced Topics</h2>
+                <p class="text-center text-gray-600 mb-16 text-lg">Comprehensive coverage of advanced radiology concepts for AIIMS & RRB preparation</p>
+                
+                <div class="grid md:grid-cols-5 gap-8">
+                    <div class="card-3d bg-white rounded-2xl shadow-xl p-8 text-center border-t-4 border-blue-500 hover:shadow-2xl transition-all">
+                        <div class="text-5xl mb-6 section-icon">🧬</div>
+                        <h3 class="text-xl font-bold mb-4 text-gray-800">Section 1</h3>
+                        <p class="text-gray-600 mb-4">Advanced Physics & Dosimetry</p>
+                        <div class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold">20 Questions</div>
+                    </div>
+                    
+                    <div class="card-3d bg-white rounded-2xl shadow-xl p-8 text-center border-t-4 border-green-500 hover:shadow-2xl transition-all">
+                        <div class="text-5xl mb-6 section-icon">🦴</div>
+                        <h3 class="text-xl font-bold mb-4 text-gray-800">Section 2</h3>
+                        <p class="text-gray-600 mb-4">Complex Positioning & Procedures</p>
+                        <div class="bg-green-100 text-green-800 px-4 py-2 rounded-full text-sm font-semibold">20 Questions</div>
+                    </div>
+                    
+                    <div class="card-3d bg-white rounded-2xl shadow-xl p-8 text-center border-t-4 border-purple-500 hover:shadow-2xl transition-all">
+                        <div class="text-5xl mb-6 section-icon">🔧</div>
+                        <h3 class="text-xl font-bold mb-4 text-gray-800">Section 3</h3>
+                        <p class="text-gray-600 mb-4">Digital Imaging & QA</p>
+                        <div class="bg-purple-100 text-purple-800 px-4 py-2 rounded-full text-sm font-semibold">20 Questions</div>
+                    </div>
+                    
+                    <div class="card-3d bg-white rounded-2xl shadow-xl p-8 text-center border-t-4 border-red-500 hover:shadow-2xl transition-all">
+                        <div class="text-5xl mb-6 section-icon">🔍</div>
+                        <h3 class="text-xl font-bold mb-4 text-gray-800">Section 4</h3>
+                        <p class="text-gray-600 mb-4">Advanced Pathology & Diagnosis</p>
+                        <div class="bg-red-100 text-red-800 px-4 py-2 rounded-full text-sm font-semibold">20 Questions</div>
+                    </div>
+                    
+                    <div class="card-3d bg-white rounded-2xl shadow-xl p-8 text-center border-t-4 border-yellow-500 hover:shadow-2xl transition-all">
+                        <div class="text-5xl mb-6 section-icon">👨‍⚕️</div>
+                        <h3 class="text-xl font-bold mb-4 text-gray-800">Section 5</h3>
+                        <p class="text-gray-600 mb-4">Professional Practice & Management</p>
+                        <div class="bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full text-sm font-semibold">20 Questions</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="bg-white py-20">
+            <div class="max-w-7xl mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">Why Choose Module-3?</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-blue-50 to-indigo-100">
+                        <div class="text-4xl mb-4">🎯</div>
+                        <h3 class="text-xl font-bold mb-4">Advanced Level</h3>
+                        <p class="text-gray-600">Challenging questions designed for AIIMS & RRB competitive level preparation</p>
+                    </div>
+                    <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-green-50 to-emerald-100">
+                        <div class="text-4xl mb-4">⏱️</div>
+                        <h3 class="text-xl font-bold mb-4">Timed Practice</h3>
+                        <p class="text-gray-600">Real exam simulation with 30-minute timer per section</p>
+                    </div>
+                    <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-purple-50 to-violet-100">
+                        <div class="text-4xl mb-4">📊</div>
+                        <h3 class="text-xl font-bold mb-4">Detailed Analytics</h3>
+                        <p class="text-gray-600">Comprehensive performance analysis and progress tracking</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quizzes Section -->
+    <div id="quizzes" class="section hidden">
+        <div class="max-w-7xl mx-auto px-4 py-12">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4 text-gray-800">AIIMS & RRB Module-3</h2>
+                <p class="text-gray-600 text-lg">Advanced Radiology Preparation - 100 Expert Level Questions</p>
+            </div>
+            
+            <!-- Section Progress Dashboard -->
+            <div id="section-dashboard" class="grid md:grid-cols-5 gap-6 mb-12">
+                <div class="section-card bg-gradient-to-br from-blue-500 to-blue-600 p-6 rounded-2xl text-white text-center cursor-pointer transform hover:scale-105 transition-all shadow-xl" onclick="startSection(0)">
+                    <div class="text-3xl mb-3">🧬</div>
+                    <h3 class="font-bold text-lg">Section 1</h3>
+                    <p class="text-sm opacity-90 mb-3">Advanced Physics</p>
+                    <div class="bg-white bg-opacity-30 rounded-full h-3 mb-2">
+                        <div class="section-progress bg-white h-3 rounded-full transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                    <p class="text-xs font-semibold">0/20 completed</p>
+                </div>
+                
+                <div class="section-card bg-gradient-to-br from-gray-400 to-gray-500 p-6 rounded-2xl text-white text-center cursor-not-allowed opacity-75">
+                    <div class="text-3xl mb-3">🦴</div>
+                    <h3 class="font-bold text-lg">Section 2</h3>
+                    <p class="text-sm opacity-90 mb-3">Complex Positioning</p>
+                    <div class="bg-white bg-opacity-30 rounded-full h-3 mb-2">
+                        <div class="section-progress bg-white h-3 rounded-full" style="width: 0%"></div>
+                    </div>
+                    <p class="text-xs font-semibold">🔒 Locked</p>
+                </div>
+                
+                <div class="section-card bg-gradient-to-br from-gray-400 to-gray-500 p-6 rounded-2xl text-white text-center cursor-not-allowed opacity-75">
+                    <div class="text-3xl mb-3">🔧</div>
+                    <h3 class="font-bold text-lg">Section 3</h3>
+                    <p class="text-sm opacity-90 mb-3">Digital Imaging</p>
+                    <div class="bg-white bg-opacity-30 rounded-full h-3 mb-2">
+                        <div class="section-progress bg-white h-3 rounded-full" style="width: 0%"></div>
+                    </div>
+                    <p class="text-xs font-semibold">🔒 Locked</p>
+                </div>
+                
+                <div class="section-card bg-gradient-to-br from-gray-400 to-gray-500 p-6 rounded-2xl text-white text-center cursor-not-allowed opacity-75">
+                    <div class="text-3xl mb-3">🔍</div>
+                    <h3 class="font-bold text-lg">Section 4</h3>
+                    <p class="text-sm opacity-90 mb-3">Advanced Pathology</p>
+                    <div class="bg-white bg-opacity-30 rounded-full h-3 mb-2">
+                        <div class="section-progress bg-white h-3 rounded-full" style="width: 0%"></div>
+                    </div>
+                    <p class="text-xs font-semibold">🔒 Locked</p>
+                </div>
+                
+                <div class="section-card bg-gradient-to-br from-gray-400 to-gray-500 p-6 rounded-2xl text-white text-center cursor-not-allowed opacity-75">
+                    <div class="text-3xl mb-3">👨‍⚕️</div>
+                    <h3 class="font-bold text-lg">Section 5</h3>
+                    <p class="text-sm opacity-90 mb-3">Professional Practice</p>
+                    <div class="bg-white bg-opacity-30 rounded-full h-3 mb-2">
+                        <div class="section-progress bg-white h-3 rounded-full" style="width: 0%"></div>
+                    </div>
+                    <p class="text-xs font-semibold">🔒 Locked</p>
+                </div>
+            </div>
+
+            <!-- Quiz Interface -->
+            <div id="quiz-interface" class="hidden">
+                <div class="quiz-card relative bg-white rounded-3xl shadow-2xl p-10 neon-glow">
+                    <!-- Section Header -->
+                    <div class="text-center mb-8">
+                        <h3 class="text-3xl font-bold text-gray-800 mb-2" id="section-title">Section 1: Advanced Physics & Dosimetry</h3>
+                        <p class="text-gray-600 text-lg">AIIMS & RRB Expert Level Questions</p>
+                    </div>
+
+                    <!-- Enhanced Progress Bar -->
+                    <div class="mb-8">
+                        <div class="flex justify-between text-sm text-gray-600 mb-3">
+                            <span class="font-semibold">Question <span id="current-question" class="text-blue-600">1</span> of <span id="total-questions">20</span></span>
+                            <span class="font-semibold">Time: <span id="timer" class="text-red-600">30:00</span></span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-4 shadow-inner">
+                            <div id="progress-bar" class="gradient-primary h-4 rounded-full transition-all duration-500 shadow-lg" style="width: 5%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Question -->
+                    <div class="mb-10">
+                        <h4 class="text-2xl font-semibold mb-6 text-gray-800 leading-relaxed" id="question-text">Loading question...</h4>
+                        <div id="options" class="space-y-4">
+                            <!-- Options will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="flex justify-between items-center">
+                        <button id="prev-btn" onclick="previousQuestion()" class="bg-gray-300 text-gray-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-400 transition-all transform hover:scale-105" disabled>
+                            ← Previous
+                        </button>
+                        <div class="text-center">
+                            <p class="text-sm text-gray-500 mb-2">Progress</p>
+                            <div class="flex space-x-2">
+                                <div class="w-3 h-3 bg-blue-500 rounded-full"></div>
+                                <div class="w-3 h-3 bg-gray-300 rounded-full"></div>
+                                <div class="w-3 h-3 bg-gray-300 rounded-full"></div>
+                            </div>
+                        </div>
+                        <button id="next-btn" onclick="nextQuestion()" class="gradient-primary text-white px-8 py-3 rounded-xl font-semibold hover:opacity-90 transition-all transform hover:scale-105">
+                            Next →
+                        </button>
+                        <button id="submit-section-btn" onclick="submitSection()" class="bg-green-600 text-white px-8 py-3 rounded-xl font-semibold hover:bg-green-700 transition-all transform hover:scale-105 hidden">
+                            Submit Section
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section Results -->
+            <div id="section-results" class="hidden">
+                <div class="bg-white rounded-3xl shadow-2xl p-10 text-center">
+                    <h3 class="text-3xl font-bold mb-6" id="section-result-title">Section 1 Results</h3>
+                    <div class="text-8xl font-bold gradient-primary bg-clip-text text-transparent mb-6" id="section-score-display">85%</div>
+                    <div class="text-2xl mb-8">
+                        <span id="section-correct-answers" class="text-green-600 font-bold">17</span> out of 
+                        <span id="section-total-answers" class="font-bold">20</span> correct
+                    </div>
+                    <div class="text-2xl font-bold mb-8" id="section-grade-display">Grade: A</div>
+                    
+                    <div class="flex justify-center space-x-6 mb-10">
+                        <button onclick="showSectionReview()" class="gradient-primary text-white px-8 py-3 rounded-xl font-semibold hover:opacity-90 transition-all transform hover:scale-105">
+                            📝 Review Answers
+                        </button>
+                        <button onclick="retakeSection()" class="gradient-secondary text-white px-8 py-3 rounded-xl font-semibold hover:opacity-90 transition-all transform hover:scale-105">
+                            🔄 Retake Section
+                        </button>
+                        <button id="next-section-btn" onclick="proceedToNextSection()" class="bg-green-600 text-white px-8 py-3 rounded-xl font-semibold hover:bg-green-700 transition-all transform hover:scale-105">
+                            ➡️ Next Section
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Answer Review -->
+                <div id="section-answer-review" class="hidden mt-10">
+                    <div class="bg-white rounded-3xl shadow-2xl p-10">
+                        <h4 class="text-2xl font-bold mb-8 text-center">📚 Detailed Answer Review</h4>
+                        <div id="section-wrong-answers-list">
+                            <!-- Wrong answers will be populated here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Final Results -->
+            <div id="final-results" class="hidden">
+                <div class="bg-white rounded-3xl shadow-2xl p-10 text-center">
+                    <h3 class="text-4xl font-bold mb-8 text-green-600">🎉 Module-3 Complete!</h3>
+                    <div class="grid md:grid-cols-5 gap-6 mb-10">
+                        <div class="bg-blue-50 p-6 rounded-2xl border-2 border-blue-200">
+                            <h4 class="font-bold text-blue-800 mb-2">Section 1</h4>
+                            <p class="text-3xl font-bold text-blue-600" id="final-section-1">0/20</p>
+                            <p class="text-sm text-blue-600">Advanced Physics</p>
+                        </div>
+                        <div class="bg-green-50 p-6 rounded-2xl border-2 border-green-200">
+                            <h4 class="font-bold text-green-800 mb-2">Section 2</h4>
+                            <p class="text-3xl font-bold text-green-600" id="final-section-2">0/20</p>
+                            <p class="text-sm text-green-600">Complex Positioning</p>
+                        </div>
+                        <div class="bg-purple-50 p-6 rounded-2xl border-2 border-purple-200">
+                            <h4 class="font-bold text-purple-800 mb-2">Section 3</h4>
+                            <p class="text-3xl font-bold text-purple-600" id="final-section-3">0/20</p>
+                            <p class="text-sm text-purple-600">Digital Imaging</p>
+                        </div>
+                        <div class="bg-red-50 p-6 rounded-2xl border-2 border-red-200">
+                            <h4 class="font-bold text-red-800 mb-2">Section 4</h4>
+                            <p class="text-3xl font-bold text-red-600" id="final-section-4">0/20</p>
+                            <p class="text-sm text-red-600">Advanced Pathology</p>
+                        </div>
+                        <div class="bg-yellow-50 p-6 rounded-2xl border-2 border-yellow-200">
+                            <h4 class="font-bold text-yellow-800 mb-2">Section 5</h4>
+                            <p class="text-3xl font-bold text-yellow-600" id="final-section-5">0/20</p>
+                            <p class="text-sm text-yellow-600">Professional Practice</p>
+                        </div>
+                    </div>
+                    <div class="text-6xl font-bold gradient-primary bg-clip-text text-transparent mb-6" id="overall-score">85%</div>
+                    <div class="text-2xl mb-8">
+                        Overall: <span id="overall-correct" class="text-green-600 font-bold">85</span> out of 100 correct
+                    </div>
+                    <div class="text-2xl font-bold mb-10" id="overall-grade">Final Grade: B+</div>
+                    
+                    <button onclick="resetModule()" class="gradient-primary text-white px-10 py-4 rounded-xl font-bold text-lg hover:opacity-90 transition-all transform hover:scale-105">
+                        🔄 Restart Module-3
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Leaderboard Section -->
+    <div id="leaderboard" class="section hidden">
+        <div class="max-w-7xl mx-auto px-4 py-12">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">🏆 Module-3 Leaderboard</h2>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Top Performers -->
+                <div class="lg:col-span-2">
+                    <div class="bg-white rounded-3xl shadow-2xl p-8">
+                        <h3 class="text-2xl font-bold mb-6 text-center">Top Performers</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4 p-4 bg-gradient-to-r from-yellow-50 to-yellow-100 rounded-2xl border-2 border-yellow-200">
+                                <div class="text-3xl">🥇</div>
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-lg">Soumya Prakash Sarangi</h4>
+                                    <p class="text-sm text-gray-600">VSS Medical College</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-2xl font-bold text-yellow-600">98%</p>
+                                    <p class="text-sm text-gray-600">98/100</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4 p-4 bg-gradient-to-r from-gray-50 to-gray-100 rounded-2xl border-2 border-gray-200">
+                                <div class="text-3xl">🥈</div>
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-lg">Priya Sharma</h4>
+                                    <p class="text-sm text-gray-600">AIIMS Delhi</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-2xl font-bold text-gray-600">95%</p>
+                                    <p class="text-sm text-gray-600">95/100</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4 p-4 bg-gradient-to-r from-orange-50 to-orange-100 rounded-2xl border-2 border-orange-200">
+                                <div class="text-3xl">🥉</div>
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-lg">Rajesh Kumar</h4>
+                                    <p class="text-sm text-gray-600">PGI Chandigarh</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-2xl font-bold text-orange-600">92%</p>
+                                    <p class="text-sm text-gray-600">92/100</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Statistics -->
+                <div class="space-y-6">
+                    <div class="bg-white rounded-3xl shadow-2xl p-6">
+                        <h3 class="text-xl font-bold mb-4 text-center">Module Statistics</h3>
+                        <div class="space-y-4">
+                            <div class="text-center">
+                                <p class="text-3xl font-bold text-blue-600">1,247</p>
+                                <p class="text-sm text-gray-600">Total Attempts</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-3xl font-bold text-green-600">78%</p>
+                                <p class="text-sm text-gray-600">Average Score</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-3xl font-bold text-purple-600">23:45</p>
+                                <p class="text-sm text-gray-600">Average Time</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-3xl shadow-2xl p-6">
+                        <h3 class="text-xl font-bold mb-4 text-center">Your Progress</h3>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-blue-600 mb-2">0%</div>
+                            <p class="text-gray-600 mb-4">Complete Module-3 to see your ranking!</p>
+                            <button onclick="showSection('quizzes')" class="gradient-primary text-white px-6 py-2 rounded-xl font-semibold hover:opacity-90 transition-all">
+                                Start Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <div class="gradient-primary rounded-2xl p-6 inline-block shadow-2xl">
+                    <p class="text-2xl font-bold mb-2">Created by Soumya Prakash Sarangi</p>
+                    <p class="text-lg opacity-90 mb-4">Radiographer, VSS Medical College</p>
+                    <div class="flex justify-center space-x-6">
+                        <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full">📱 Instagram: @I_am_soumya99</span>
+                        <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full">📢 Telegram: THE RADIOLOGY HUB</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <h3 class="text-3xl font-bold mb-6 floating">🏥 THE RADIOLOGY HUB</h3>
+                <p class="text-gray-300 text-lg mb-8">Advanced AIIMS & RRB preparation platform for radiology professionals.</p>
+                <div class="border-t border-gray-700 pt-8">
+                    <p class="text-gray-400">&copy; 2024 The Radiology Hub. All rights reserved. | Module-3 Advanced Edition</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Module-3 Questions - 100 Completely Different Questions
+        const moduleQuestions = [
+            // Section 1: Advanced Physics & Dosimetry (20 questions)
+            [
+                {
+                    question: "The mass attenuation coefficient is independent of:",
+                    options: ["Photon energy", "Atomic number of absorber", "Density of absorber", "Thickness of absorber"],
+                    correct: 3,
+                    explanation: "Mass attenuation coefficient (μ/ρ) is independent of density and thickness, depending only on photon energy and atomic composition."
+                },
+                {
+                    question: "In Compton scattering, the maximum energy transfer occurs when the scattering angle is:",
+                    options: ["0 degrees", "90 degrees", "180 degrees", "45 degrees"],
+                    correct: 2,
+                    explanation: "Maximum energy transfer in Compton scattering occurs at 180° (backscatter), where the photon reverses direction."
+                },
+                {
+                    question: "The K-edge absorption occurs when:",
+                    options: ["Photon energy equals K-shell binding energy", "Photon energy exceeds K-shell binding energy", "Photon energy is half of K-shell binding energy", "Photon energy is twice K-shell binding energy"],
+                    correct: 1,
+                    explanation: "K-edge absorption occurs when incident photon energy just exceeds the K-shell binding energy, causing a sharp increase in absorption."
+                },
+                {
+                    question: "Kerma stands for:",
+                    options: ["Kinetic Energy Released in Matter", "Kinetic Energy Radiated in Material", "Kinetic Energy Released per unit Mass", "Kinetic Energy Radiated per unit Mass"],
+                    correct: 2,
+                    explanation: "KERMA stands for Kinetic Energy Released per unit Mass, measuring initial kinetic energy of charged particles."
+                },
+                {
+                    question: "The buildup factor accounts for:",
+                    options: ["Primary radiation only", "Scattered radiation contribution", "Characteristic radiation", "Bremsstrahlung radiation"],
+                    correct: 1,
+                    explanation: "Buildup factor accounts for the contribution of scattered radiation to the total dose at a point in the medium."
+                },
+                {
+                    question: "Exposure rate constant (Γ) has units of:",
+                    options: ["R·m²/Ci·h", "R·cm²/mCi·h", "mR·m²/GBq·h", "All of the above"],
+                    correct: 3,
+                    explanation: "Exposure rate constant can be expressed in various units: R·m²/Ci·h, R·cm²/mCi·h, or mR·m²/GBq·h."
+                },
+                {
+                    question: "The photoelectric absorption probability is proportional to:",
+                    options: ["Z³/E³", "Z⁴/E³", "Z³/E⁴", "Z⁵/E³"],
+                    correct: 0,
+                    explanation: "Photoelectric absorption probability is proportional to Z³/E³ for photon energies well above absorption edges."
+                },
+                {
+                    question: "Bragg-Gray cavity theory requires that the cavity:",
+                    options: ["Be large compared to electron range", "Be small compared to electron range", "Have the same atomic number as the medium", "Be filled with air"],
+                    correct: 1,
+                    explanation: "Bragg-Gray cavity theory requires the cavity to be small compared to the range of secondary electrons."
+                },
+                {
+                    question: "The W-value for air is approximately:",
+                    options: ["33.97 eV/ion pair", "35.0 eV/ion pair", "30.0 eV/ion pair", "40.0 eV/ion pair"],
+                    correct: 0,
+                    explanation: "The W-value (average energy per ion pair) for air is approximately 33.97 eV per ion pair."
+                },
+                {
+                    question: "Coherent scattering is also known as:",
+                    options: ["Thomson scattering", "Rayleigh scattering", "Classical scattering", "All of the above"],
+                    correct: 3,
+                    explanation: "Coherent scattering is known by several names: Thomson, Rayleigh, or classical scattering, depending on the energy range."
+                },
+                {
+                    question: "The linear energy transfer (LET) of alpha particles in tissue is approximately:",
+                    options: ["0.3 keV/μm", "3 keV/μm", "100 keV/μm", "1000 keV/μm"],
+                    correct: 2,
+                    explanation: "Alpha particles have high LET of approximately 100 keV/μm in tissue, making them densely ionizing."
+                },
+                {
+                    question: "Pair production threshold energy is:",
+                    options: ["0.511 MeV", "1.022 MeV", "1.533 MeV", "2.044 MeV"],
+                    correct: 1,
+                    explanation: "Pair production threshold is 1.022 MeV, equivalent to twice the electron rest mass energy (2 × 0.511 MeV)."
+                },
+                {
+                    question: "The f-factor in dosimetry relates:",
+                    options: ["Kerma to absorbed dose", "Exposure to absorbed dose", "Fluence to kerma", "Energy fluence to dose"],
+                    correct: 0,
+                    explanation: "The f-factor relates kerma to absorbed dose, accounting for the fraction of kinetic energy that is absorbed locally."
+                },
+                {
+                    question: "Electron equilibrium exists when:",
+                    options: ["Electrons entering = electrons leaving", "Primary photons = scattered photons", "Dose rate is constant", "Energy is conserved"],
+                    correct: 0,
+                    explanation: "Electron equilibrium exists when the number of electrons entering a volume equals those leaving, ensuring dose equilibrium."
+                },
+                {
+                    question: "The mass-energy absorption coefficient differs from mass attenuation coefficient by:",
+                    options: ["Accounting for scattered photons", "Excluding coherent scattering", "Including only absorbed energy", "Considering only primary photons"],
+                    correct: 2,
+                    explanation: "Mass-energy absorption coefficient considers only the energy actually absorbed in the medium, excluding scattered radiation."
+                },
+                {
+                    question: "Stopping power has units of:",
+                    options: ["MeV/cm", "MeV·cm²/g", "keV/μm", "All of the above"],
+                    correct: 3,
+                    explanation: "Stopping power can be expressed in various units: MeV/cm (linear), MeV·cm²/g (mass), or keV/μm."
+                },
+                {
+                    question: "The Fano theorem states that:",
+                    options: ["Dose varies with density", "Dose is independent of atomic number", "Dose variance is proportional to mean dose", "Energy deposition follows Poisson statistics"],
+                    correct: 2,
+                    explanation: "Fano theorem states that the variance in energy deposition is proportional to the mean energy deposited."
+                },
+                {
+                    question: "Bremsstrahlung efficiency increases with:",
+                    options: ["Atomic number and electron energy", "Atomic number only", "Electron energy only", "Target thickness"],
+                    correct: 0,
+                    explanation: "Bremsstrahlung efficiency is proportional to both atomic number (Z) and electron kinetic energy."
+                },
+                {
+                    question: "The Spencer-Attix cavity theory is applicable when:",
+                    options: ["Cavity is gas-filled", "Cavity size is comparable to electron range", "Wall material differs from medium", "All of the above"],
+                    correct: 3,
+                    explanation: "Spencer-Attix theory applies to gas-filled cavities of intermediate size with walls of different material than the medium."
+                },
+                {
+                    question: "Auger electrons are produced following:",
+                    options: ["Photoelectric absorption", "Compton scattering", "Pair production", "Coherent scattering"],
+                    correct: 0,
+                    explanation: "Auger electrons are produced when inner shell vacancies (from photoelectric absorption) are filled by radiationless transitions."
+                }
+            ],
+            // Section 2: Complex Positioning & Procedures (20 questions)
+            [
+                {
+                    question: "For transthoracic lateral shoulder, the central ray should be:",
+                    options: ["Horizontal to surgical neck", "10° cephalic to surgical neck", "10° caudal to surgical neck", "Perpendicular to scapular body"],
+                    correct: 0,
+                    explanation: "Transthoracic lateral shoulder requires horizontal central ray directed to the surgical neck of the humerus."
+                },
+                {
+                    question: "The Stecher method for scaphoid requires:",
+                    options: ["Hand pronated, wrist extended", "Hand supinated, wrist flexed", "Hand in ulnar deviation, elevated 20°", "Hand in radial deviation, elevated 20°"],
+                    correct: 2,
+                    explanation: "Stecher method requires ulnar deviation with the hand elevated 20° to elongate and open the scaphoid."
+                },
+                {
+                    question: "For axiolateral hip (Danelius-Miller method), the central ray is:",
+                    options: ["Perpendicular to femoral neck", "Parallel to femoral neck", "15° posterior to femoral neck", "15° anterior to femoral neck"],
+                    correct: 0,
+                    explanation: "Danelius-Miller method requires central ray perpendicular to the femoral neck and image receptor."
+                },
+                {
+                    question: "The Holmblad method demonstrates:",
+                    options: ["Intercondylar fossa", "Patellofemoral joint", "Tibial plateau", "Femoral condyles"],
+                    correct: 0,
+                    explanation: "Holmblad method (PA axial knee) demonstrates the intercondylar fossa with patient kneeling on table."
+                },
+                {
+                    question: "For lateral thoracic spine, the central ray should be:",
+                    options: ["Perpendicular to T7", "10° caudal to T7", "10° cephalic to T7", "Parallel to vertebral bodies"],
+                    correct: 0,
+                    explanation: "Lateral thoracic spine requires central ray perpendicular to T7 (level of inferior angle of scapula)."
+                },
+                {
+                    question: "The Fuchs method is used for:",
+                    options: ["Odontoid process", "Atlas and axis", "Cervical articular pillars", "Cervical intervertebral foramina"],
+                    correct: 0,
+                    explanation: "Fuchs method is an AP projection of the odontoid process with the patient supine and chin extended."
+                },
+                {
+                    question: "For PA oblique hand, the hand should be rotated:",
+                    options: ["45° toward thumb side", "45° toward little finger side", "30° toward thumb side", "60° toward little finger side"],
+                    correct: 1,
+                    explanation: "PA oblique hand requires 45° rotation toward the little finger side to demonstrate joint spaces optimally."
+                },
+                {
+                    question: "The Judet method demonstrates:",
+                    options: ["Acetabular columns", "Hip joint space", "Femoral head", "Sacroiliac joints"],
+                    correct: 0,
+                    explanation: "Judet method uses 45° oblique positions to demonstrate the anterior and posterior acetabular columns."
+                },
+                {
+                    question: "For axial calcaneus (plantodorsal), the central ray angulation is:",
+                    options: ["40° cephalic", "40° caudal", "30° cephalic", "50° cephalic"],
+                    correct: 0,
+                    explanation: "Axial calcaneus requires 40° cephalic angulation to demonstrate the calcaneus in profile."
+                },
+                {
+                    question: "The Norgaard method (ball-catcher's view) demonstrates:",
+                    options: ["Early rheumatoid changes", "Fractures", "Dislocations", "Soft tissue swelling"],
+                    correct: 0,
+                    explanation: "Norgaard method is specifically designed to demonstrate early erosive changes in rheumatoid arthritis."
+                },
+                {
+                    question: "For lateral rectum position, the central ray should be:",
+                    options: ["Perpendicular to ASIS", "Perpendicular to coccyx", "2 inches posterior to ASIS", "At level of greater trochanter"],
+                    correct: 2,
+                    explanation: "Lateral rectum requires central ray perpendicular to a point 2 inches posterior to ASIS."
+                },
+                {
+                    question: "The West Point method demonstrates:",
+                    options: ["Anterior glenoid rim", "Posterior glenoid rim", "Coracoid process", "Acromion process"],
+                    correct: 0,
+                    explanation: "West Point method is an axillary projection that demonstrates the anterior glenoid rim and Hill-Sachs lesions."
+                },
+                {
+                    question: "For AP oblique cervical spine, the patient is rotated:",
+                    options: ["15-20°", "25-30°", "45-50°", "60-70°"],
+                    correct: 2,
+                    explanation: "AP oblique cervical spine requires 45-50° rotation to open the intervertebral foramina optimally."
+                },
+                {
+                    question: "The Merchant method demonstrates:",
+                    options: ["Patellofemoral joint", "Tibiofemoral joint", "Intercondylar fossa", "Tibial spines"],
+                    correct: 0,
+                    explanation: "Merchant method is an axial projection that demonstrates the patellofemoral joint space and patellar alignment."
+                },
+                {
+                    question: "For lateral nasal bones, the central ray should be:",
+                    options: ["Perpendicular to nasion", "Perpendicular to rhinion", "Parallel to nasal bones", "Angled 15° caudal"],
+                    correct: 1,
+                    explanation: "Lateral nasal bones require central ray perpendicular to the rhinion (tip of nasal bones)."
+                },
+                {
+                    question: "The Clements-Nakayama method is used for:",
+                    options: ["Lateral hip in wheelchair patients", "Axiolateral hip", "AP hip in trauma", "Frog-leg lateral hip"],
+                    correct: 0,
+                    explanation: "Clements-Nakayama method allows lateral hip imaging of patients who cannot be moved from wheelchair."
+                },
+                {
+                    question: "For tangential patella (Settegast method), the knee is flexed:",
+                    options: ["90°", "120°", "135°", "As much as possible"],
+                    correct: 3,
+                    explanation: "Settegast method requires maximum knee flexion (as much as patient can tolerate) to demonstrate patella in profile."
+                },
+                {
+                    question: "The Ottonello method demonstrates:",
+                    options: ["Temporal bone", "Mandibular condyles", "TMJ", "Internal auditory canal"],
+                    correct: 3,
+                    explanation: "Ottonello method is a lateral projection that demonstrates the internal auditory canal."
+                },
+                {
+                    question: "For AP oblique foot, the foot should be rotated:",
+                    options: ["15° medially", "30° medially", "30° laterally", "45° laterally"],
+                    correct: 1,
+                    explanation: "AP oblique foot requires 30° medial rotation to demonstrate the cuboid and lateral cuneiform optimally."
+                },
+                {
+                    question: "The Arcelin method demonstrates:",
+                    options: ["Petrous pyramids", "Temporomandibular joints", "Mastoid air cells", "External auditory canal"],
+                    correct: 0,
+                    explanation: "Arcelin method is a lateral projection that demonstrates the petrous pyramid and internal auditory canal."
+                }
+            ],
+            // Section 3: Digital Imaging & Quality Assurance (20 questions)
+            [
+                {
+                    question: "The detective quantum efficiency (DQE) of a digital detector measures:",
+                    options: ["Spatial resolution", "Contrast resolution", "Noise performance", "Dynamic range"],
+                    correct: 2,
+                    explanation: "DQE measures how efficiently a detector transfers signal-to-noise ratio from input to output, indicating noise performance."
+                },
+                {
+                    question: "Modulation Transfer Function (MTF) measures:",
+                    options: ["Contrast sensitivity", "Spatial frequency response", "Noise characteristics", "Dynamic range"],
+                    correct: 1,
+                    explanation: "MTF measures the spatial frequency response of an imaging system, indicating its ability to reproduce fine detail."
+                },
+                {
+                    question: "The Nyquist frequency is:",
+                    options: ["Half the sampling frequency", "Twice the sampling frequency", "Equal to sampling frequency", "One-fourth the sampling frequency"],
+                    correct: 0,
+                    explanation: "Nyquist frequency is half the sampling frequency and represents the highest frequency that can be accurately reproduced."
+                },
+                {
+                    question: "Aliasing artifacts occur when:",
+                    options: ["Sampling frequency is too high", "Sampling frequency is too low", "Pixel size is too large", "Matrix size is too small"],
+                    correct: 1,
+                    explanation: "Aliasing occurs when the sampling frequency is less than twice the highest spatial frequency in the image (Nyquist criterion)."
+                },
+                {
+                    question: "The fill factor of a digital detector refers to:",
+                    options: ["Percentage of pixel area that is light-sensitive", "Number of pixels per unit area", "Dynamic range of the detector", "Quantum detection efficiency"],
+                    correct: 0,
+                    explanation: "Fill factor is the percentage of each pixel area that is actually sensitive to radiation, affecting detective quantum efficiency."
+                },
+                {
+                    question: "Flat field correction compensates for:",
+                    options: ["Patient motion", "Detector non-uniformity", "Scatter radiation", "Beam hardening"],
+                    correct: 1,
+                    explanation: "Flat field correction compensates for non-uniform detector response across the imaging area."
+                },
+                {
+                    question: "The characteristic curve of a digital system shows:",
+                    options: ["Linear response throughout", "S-shaped response", "Exponential response", "Logarithmic response"],
+                    correct: 0,
+                    explanation: "Digital systems typically show linear response over their entire dynamic range, unlike film systems."
+                },
+                {
+                    question: "Quantum noise in digital imaging is:",
+                    options: ["Inversely proportional to square root of photons", "Directly proportional to number of photons", "Independent of photon number", "Proportional to square of photons"],
+                    correct: 0,
+                    explanation: "Quantum noise follows Poisson statistics and is inversely proportional to the square root of the number of photons."
+                },
+                {
+                    question: "The presampling MTF is limited by:",
+                    options: ["Pixel size", "Focal spot size", "Detector thickness", "All of the above"],
+                    correct: 3,
+                    explanation: "Presampling MTF is limited by focal spot size, detector thickness, and other factors before digital sampling occurs."
+                },
+                {
+                    question: "Windowing in digital imaging affects:",
+                    options: ["Spatial resolution", "Contrast display", "Noise level", "Geometric distortion"],
+                    correct: 1,
+                    explanation: "Windowing (window level and width) affects how contrast is displayed on the monitor without changing the actual image data."
+                },
+                {
+                    question: "The line spread function (LSF) is:",
+                    options: ["Fourier transform of MTF", "Response to a point source", "Response to a line source", "Derivative of edge spread function"],
+                    correct: 2,
+                    explanation: "Line spread function is the system's response to a thin line source and is used to calculate MTF."
+                },
+                {
+                    question: "Structured noise in digital imaging is caused by:",
+                    options: ["Quantum mottle", "Electronic noise", "Grid lines or detector structure", "Patient motion"],
+                    correct: 2,
+                    explanation: "Structured noise appears as regular patterns from grid lines, detector element structure, or processing artifacts."
+                },
+                {
+                    question: "The dynamic range of a digital system is typically:",
+                    options: ["8 bits (256 levels)", "10 bits (1024 levels)", "12-16 bits (4096-65536 levels)", "6 bits (64 levels)"],
+                    correct: 2,
+                    explanation: "Medical digital imaging systems typically have 12-16 bit dynamic range, providing 4096-65536 gray levels."
+                },
+                {
+                    question: "Lag in digital detectors refers to:",
+                    options: ["Slow readout time", "Residual signal after exposure", "Processing delay", "Display refresh rate"],
+                    correct: 1,
+                    explanation: "Lag is the residual signal that persists in the detector after the X-ray exposure has ended."
+                },
+                {
+                    question: "The point spread function (PSF) describes:",
+                    options: ["System response to a point source", "Noise characteristics", "Contrast sensitivity", "Dynamic range"],
+                    correct: 0,
+                    explanation: "Point spread function describes how the imaging system responds to a point source of radiation."
+                },
+                {
+                    question: "Ghosting in digital imaging is caused by:",
+                    options: ["Incomplete erasure of previous image", "Double exposure", "Patient motion", "Electronic interference"],
+                    correct: 0,
+                    explanation: "Ghosting occurs when the detector retains traces of previous images due to incomplete erasure or lag."
+                },
+                {
+                    question: "The Wiener spectrum measures:",
+                    options: ["Spatial resolution", "Noise power as function of frequency", "Contrast sensitivity", "Detective quantum efficiency"],
+                    correct: 1,
+                    explanation: "Wiener spectrum (noise power spectrum) measures noise power as a function of spatial frequency."
+                },
+                {
+                    question: "Binning in digital detectors:",
+                    options: ["Increases spatial resolution", "Decreases noise", "Increases acquisition speed", "Both B and C"],
+                    correct: 3,
+                    explanation: "Binning combines adjacent pixels, reducing noise and increasing acquisition speed at the cost of spatial resolution."
+                },
+                {
+                    question: "The contrast-to-noise ratio (CNR) is:",
+                    options: ["Contrast divided by noise", "Signal divided by noise", "MTF divided by noise", "DQE multiplied by contrast"],
+                    correct: 0,
+                    explanation: "CNR is the ratio of contrast (signal difference) to noise, indicating the detectability of low-contrast objects."
+                },
+                {
+                    question: "Automatic exposure control in digital systems should:",
+                    options: ["Maximize patient dose", "Optimize image quality", "Minimize patient dose while maintaining diagnostic quality", "Maximize contrast"],
+                    correct: 2,
+                    explanation: "AEC in digital systems should minimize patient dose while maintaining adequate image quality for diagnosis."
+                }
+            ],
+            // Section 4: Advanced Pathology & Diagnosis (20 questions)
+            [
+                {
+                    question: "Ankylosing spondylitis characteristically shows:",
+                    options: ["Bamboo spine appearance", "Osteoporosis", "Joint space widening", "Soft tissue calcification"],
+                    correct: 0,
+                    explanation: "Ankylosing spondylitis shows characteristic 'bamboo spine' appearance due to syndesmophyte formation and vertebral fusion."
+                },
+                {
+                    question: "The 'Scotty dog' sign is seen in:",
+                    options: ["Spondylolysis", "Spondylolisthesis", "Spina bifida", "Scoliosis"],
+                    correct: 0,
+                    explanation: "The 'Scotty dog' sign with a collar or broken neck indicates spondylolysis (pars interarticularis defect)."
+                },
+                {
+                    question: "Avascular necrosis most commonly affects:",
+                    options: ["Femoral head", "Scaphoid", "Lunate", "All of the above"],
+                    correct: 3,
+                    explanation: "Avascular necrosis commonly affects bones with poor blood supply: femoral head, scaphoid, and lunate."
+                },
+                {
+                    question: "The 'sunburst' pattern is characteristic of:",
+                    options: ["Osteosarcoma", "Chondrosarcoma", "Ewing sarcoma", "Multiple myeloma"],
+                    correct: 0,
+                    explanation: "The 'sunburst' or 'hair-on-end' pattern of periosteal reaction is characteristic of osteosarcoma."
+                },
+                {
+                    question: "Looser zones (pseudofractures) are pathognomonic of:",
+                    options: ["Osteoporosis", "Osteomalacia", "Paget disease", "Hyperparathyroidism"],
+                    correct: 1,
+                    explanation: "Looser zones are pathognomonic of osteomalacia, appearing as transverse lucent bands in bones."
+                },
+                {
+                    question: "The 'rugger jersey' spine is seen in:",
+                    options: ["Renal osteodystrophy", "Osteoporosis", "Metastatic disease", "Paget disease"],
+                    correct: 0,
+                    explanation: "The 'rugger jersey' spine with alternating sclerotic and lucent bands is characteristic of renal osteodystrophy."
+                },
+                {
+                    question: "Chondrocalcinosis is associated with:",
+                    options: ["Calcium pyrophosphate dihydrate deposition", "Calcium hydroxyapatite deposition", "Uric acid crystals", "Cholesterol crystals"],
+                    correct: 0,
+                    explanation: "Chondrocalcinosis is caused by calcium pyrophosphate dihydrate (CPPD) crystal deposition in cartilage."
+                },
+                {
+                    question: "The 'coxa vara' deformity shows:",
+                    options: ["Increased neck-shaft angle", "Decreased neck-shaft angle", "Normal neck-shaft angle", "Absent femoral neck"],
+                    correct: 1,
+                    explanation: "Coxa vara shows decreased femoral neck-shaft angle (less than 120°), often due to developmental or acquired causes."
+                },
+                {
+                    question: "Osteoid osteoma characteristically shows:",
+                    options: ["Large size (>2 cm)", "Central nidus with surrounding sclerosis", "Malignant transformation", "Multiple lesions"],
+                    correct: 1,
+                    explanation: "Osteoid osteoma shows a small central nidus (<2 cm) with surrounding reactive sclerosis and night pain."
+                },
+                {
+                    question: "The 'fallen fragment' sign indicates:",
+                    options: ["Simple bone cyst", "Aneurysmal bone cyst", "Enchondroma", "Osteosarcoma"],
+                    correct: 0,
+                    explanation: "The 'fallen fragment' sign (bone fragment in dependent portion) is pathognomonic of simple bone cyst."
+                },
+                {
+                    question: "Paget disease in the skull shows:",
+                    options: ["Osteoporosis circumscripta", "Cotton wool appearance", "Basilar invagination", "All of the above"],
+                    correct: 3,
+                    explanation: "Paget disease in skull can show osteoporosis circumscripta (lytic phase), cotton wool appearance (mixed phase), and basilar invagination."
+                },
+                {
+                    question: "The 'soap bubble' appearance is seen in:",
+                    options: ["Giant cell tumor", "Osteosarcoma", "Chondrosarcoma", "Fibrous dysplasia"],
+                    correct: 0,
+                    explanation: "Giant cell tumor shows characteristic 'soap bubble' appearance with multiple septated lucencies."
+                },
+                {
+                    question: "Schmorl's nodes represent:",
+                    options: ["Disc herniation into vertebral body", "Vertebral compression fracture", "Osteophyte formation", "Facet joint arthritis"],
+                    correct: 0,
+                    explanation: "Schmorl's nodes are herniations of disc material through the vertebral endplate into the vertebral body."
+                },
+                {
+                    question: "The 'pencil-in-cup' deformity is characteristic of:",
+                    options: ["Rheumatoid arthritis", "Psoriatic arthritis", "Osteoarthritis", "Gout"],
+                    correct: 1,
+                    explanation: "The 'pencil-in-cup' deformity with bone erosion and proliferation is characteristic of psoriatic arthritis."
+                },
+                {
+                    question: "Osteoblastic metastases are most commonly from:",
+                    options: ["Breast cancer", "Lung cancer", "Prostate cancer", "Kidney cancer"],
+                    correct: 2,
+                    explanation: "Prostate cancer most commonly produces osteoblastic (sclerotic) metastases, though breast cancer can also be osteoblastic."
+                },
+                {
+                    question: "The 'doughnut' sign is seen in:",
+                    options: ["Osteoid osteoma", "Brodie abscess", "Enchondroma", "Bone island"],
+                    correct: 1,
+                    explanation: "The 'doughnut' sign with central lucency and surrounding sclerosis is characteristic of Brodie abscess (chronic osteomyelitis)."
+                },
+                {
+                    question: "Fibrous dysplasia shows:",
+                    options: ["Ground glass appearance", "Shepherd's crook deformity", "Café-au-lait spots", "All of the above"],
+                    correct: 3,
+                    explanation: "Fibrous dysplasia can show ground glass appearance, shepherd's crook deformity of femur, and café-au-lait spots (McCune-Albright syndrome)."
+                },
+                {
+                    question: "The 'rim sign' in avascular necrosis indicates:",
+                    options: ["Early stage", "Healing phase", "Subchondral fracture", "Complete collapse"],
+                    correct: 2,
+                    explanation: "The 'rim sign' (subchondral lucency) in avascular necrosis indicates subchondral fracture and impending collapse."
+                },
+                {
+                    question: "Osteopetrosis shows:",
+                    options: ["Increased bone density", "Bone-in-bone appearance", "Fractures despite density", "All of the above"],
+                    correct: 3,
+                    explanation: "Osteopetrosis shows increased bone density, 'bone-in-bone' appearance, and paradoxical fractures due to brittle bones."
+                },
+                {
+                    question: "The 'trolley track' sign is seen in:",
+                    options: ["Paget disease", "Fibrous dysplasia", "Osteopetrosis", "Hyperparathyroidism"],
+                    correct: 0,
+                    explanation: "The 'trolley track' sign (parallel sclerotic lines) in the skull vault is characteristic of Paget disease."
+                }
+            ],
+            // Section 5: Professional Practice & Management (20 questions)
+            [
+                {
+                    question: "The ALARA principle requires optimization at:",
+                    options: ["Individual level only", "Institutional level only", "Both individual and institutional levels", "National level only"],
+                    correct: 2,
+                    explanation: "ALARA requires optimization at both individual (each examination) and institutional (protocols, equipment) levels."
+                },
+                {
+                    question: "Diagnostic reference levels (DRLs) are:",
+                    options: ["Dose limits", "Investigation levels", "Optimization tools", "Legal requirements"],
+                    correct: 2,
+                    explanation: "DRLs are optimization tools used to identify unusually high patient doses and improve radiological protection."
+                },
+                {
+                    question: "Quality assurance in radiology includes:",
+                    options: ["Equipment performance monitoring", "Image quality assessment", "Dose optimization", "All of the above"],
+                    correct: 3,
+                    explanation: "QA encompasses equipment performance, image quality, dose optimization, and overall system performance."
+                },
+                {
+                    question: "The justification principle requires:",
+                    options: ["Benefit exceeds risk", "Dose is minimized", "Equipment is calibrated", "Staff is trained"],
+                    correct: 0,
+                    explanation: "Justification requires that the expected benefit to the patient exceeds the potential radiation risk."
+                },
+                {
+                    question: "Incident reporting in radiology should include:",
+                    options: ["Equipment malfunctions only", "Patient safety events only", "All safety-related incidents", "Dose limit exceedances only"],
+                    correct: 2,
+                    explanation: "Incident reporting should include all safety-related events: equipment issues, patient safety, dose incidents, and near misses."
+                },
+                {
+                    question: "Continuing professional development (CPD) for radiographers should include:",
+                    options: ["Technical skills only", "Clinical knowledge only", "Both technical and clinical competencies", "Equipment training only"],
+                    correct: 2,
+                    explanation: "CPD should encompass both technical skills and clinical knowledge to maintain professional competency."
+                },
+                {
+                    question: "Risk management in radiology involves:",
+                    options: ["Identifying hazards", "Assessing risks", "Implementing controls", "All of the above"],
+                    correct: 3,
+                    explanation: "Risk management involves systematic identification, assessment, and control of potential hazards and risks."
+                },
+                {
+                    question: "Patient dose monitoring should be performed:",
+                    options: ["Annually", "For high-dose procedures only", "Routinely for all procedures", "Only when requested"],
+                    correct: 2,
+                    explanation: "Patient dose monitoring should be performed routinely for all procedures to ensure optimization and compliance."
+                },
+                {
+                    question: "The optimization principle applies to:",
+                    options: ["Individual examinations", "Imaging protocols", "Equipment selection", "All of the above"],
+                    correct: 3,
+                    explanation: "Optimization applies to individual examinations, protocols, equipment selection, and all aspects of radiological practice."
+                },
+                {
+                    question: "Clinical audit in radiology should evaluate:",
+                    options: ["Image quality only", "Patient outcomes only", "Both processes and outcomes", "Equipment performance only"],
+                    correct: 2,
+                    explanation: "Clinical audit should evaluate both processes (protocols, procedures) and outcomes (image quality, patient care)."
+                },
+                {
+                    question: "Radiation safety training should be provided:",
+                    options: ["Once upon employment", "Annually", "When regulations change", "Regularly and when needed"],
+                    correct: 3,
+                    explanation: "Radiation safety training should be provided regularly, upon employment, when regulations change, and as needed."
+                },
+                {
+                    question: "Equipment quality control should include:",
+                    options: ["Daily checks only", "Annual inspections only", "Both routine and periodic testing", "Manufacturer servicing only"],
+                    correct: 2,
+                    explanation: "Equipment QC requires both routine daily/weekly checks and periodic comprehensive testing."
+                },
+                {
+                    question: "Patient communication should include:",
+                    options: ["Procedure explanation", "Risk information", "Benefit discussion", "All of the above"],
+                    correct: 3,
+                    explanation: "Effective patient communication includes procedure explanation, risk-benefit information, and addressing concerns."
+                },
+                {
+                    question: "Multidisciplinary team working in radiology involves:",
+                    options: ["Radiographers only", "Radiologists only", "All healthcare professionals involved in patient care", "Technical staff only"],
+                    correct: 2,
+                    explanation: "MDT working involves all healthcare professionals contributing to patient diagnosis and care."
+                },
+                {
+                    question: "Evidence-based practice in radiology requires:",
+                    options: ["Following protocols blindly", "Using best available evidence", "Ignoring patient preferences", "Relying on experience only"],
+                    correct: 1,
+                    explanation: "Evidence-based practice requires integrating best available evidence with clinical expertise and patient values."
+                },
+                {
+                    question: "Professional accountability means:",
+                    options: ["Following orders without question", "Taking responsibility for actions and decisions", "Blaming others for mistakes", "Avoiding difficult situations"],
+                    correct: 1,
+                    explanation: "Professional accountability means taking responsibility for one's actions, decisions, and professional practice."
+                },
+                {
+                    question: "Interprofessional collaboration improves:",
+                    options: ["Patient safety", "Care quality", "Communication", "All of the above"],
+                    correct: 3,
+                    explanation: "Interprofessional collaboration improves patient safety, care quality, communication, and overall healthcare outcomes."
+                },
+                {
+                    question: "Reflective practice involves:",
+                    options: ["Thinking about past experiences", "Learning from experiences", "Improving future practice", "All of the above"],
+                    correct: 3,
+                    explanation: "Reflective practice involves thinking about experiences, learning from them, and using insights to improve future practice."
+                },
+                {
+                    question: "Leadership in radiology requires:",
+                    options: ["Technical expertise only", "Management skills only", "Both technical and interpersonal skills", "Authority only"],
+                    correct: 2,
+                    explanation: "Effective leadership requires both technical expertise and interpersonal skills including communication and team management."
+                },
+                {
+                    question: "Change management in healthcare involves:",
+                    options: ["Implementing changes quickly", "Involving stakeholders", "Monitoring outcomes", "Both B and C"],
+                    correct: 3,
+                    explanation: "Effective change management involves stakeholder engagement, careful implementation, and outcome monitoring."
+                }
+            ]
+        ];
+
+        // Module state variables
+        let currentSection = 0;
+        let currentQuestionIndex = 0;
+        let sectionAnswers = [];
+        let sectionResults = [];
+        let sectionTimer;
+        let timeRemaining = 1800; // 30 minutes per section
+        let moduleProgress = {
+            sectionsCompleted: 0,
+            totalCorrect: 0,
+            sectionScores: [0, 0, 0, 0, 0]
+        };
+
+        // Section titles and colors
+        const sectionTitles = [
+            "Section 1: Advanced Physics & Dosimetry",
+            "Section 2: Complex Positioning & Procedures", 
+            "Section 3: Digital Imaging & Quality Assurance",
+            "Section 4: Advanced Pathology & Diagnosis",
+            "Section 5: Professional Practice & Management"
+        ];
+
+        const sectionColors = [
+            "from-blue-500 to-blue-600",
+            "from-green-500 to-green-600",
+            "from-purple-500 to-purple-600",
+            "from-red-500 to-red-600",
+            "from-yellow-500 to-yellow-600"
+        ];
+
+        // Navigation functions
+        function showSection(sectionName) {
+            document.querySelectorAll('.section').forEach(section => {
+                section.classList.add('hidden');
+            });
+            document.getElementById(sectionName).classList.remove('hidden');
+            
+            if (sectionName !== 'quizzes') {
+                resetQuizInterface();
+            }
+        }
+
+        // Section management
+        function startSection(sectionIndex) {
+            if (sectionIndex > moduleProgress.sectionsCompleted) {
+                alert('🔒 Please complete previous sections first!');
+                return;
+            }
+            
+            currentSection = sectionIndex;
+            currentQuestionIndex = 0;
+            sectionAnswers = new Array(20).fill(null);
+            timeRemaining = 1800; // 30 minutes
+            
+            document.getElementById('section-dashboard').classList.add('hidden');
+            document.getElementById('quiz-interface').classList.remove('hidden');
+            document.getElementById('section-results').classList.add('hidden');
+            document.getElementById('final-results').classList.add('hidden');
+            
+            document.getElementById('section-title').textContent = sectionTitles[currentSection];
+            document.getElementById('total-questions').textContent = '20';
+            
+            startSectionTimer();
+            displayCurrentQuestion();
+        }
+
+        function displayCurrentQuestion() {
+            const question = moduleQuestions[currentSection][currentQuestionIndex];
+            document.getElementById('current-question').textContent = currentQuestionIndex + 1;
+            document.getElementById('question-text').textContent = question.question;
+            
+            const optionsContainer = document.getElementById('options');
+            optionsContainer.innerHTML = '';
+            
+            question.options.forEach((option, index) => {
+                const optionDiv = document.createElement('div');
+                optionDiv.className = 'flex items-center space-x-4 p-6 border-2 border-gray-200 rounded-2xl hover:bg-gradient-to-r hover:from-blue-50 hover:to-indigo-50 cursor-pointer transition-all transform hover:scale-102';
+                optionDiv.onclick = () => selectAnswer(index);
+                
+                const isSelected = sectionAnswers[currentQuestionIndex] === index;
+                if (isSelected) {
+                    optionDiv.classList.add('bg-gradient-to-r', 'from-blue-100', 'to-indigo-100', 'border-blue-400', 'shadow-lg');
+                }
+                
+                optionDiv.innerHTML = `
+                    <div class="w-8 h-8 rounded-full border-2 ${isSelected ? 'bg-blue-500 border-blue-500' : 'border-gray-300'} flex items-center justify-center">
+                        ${isSelected ? '<div class="w-4 h-4 bg-white rounded-full"></div>' : ''}
+                    </div>
+                    <label class="flex-1 cursor-pointer font-medium text-lg">${String.fromCharCode(65 + index)}. ${option}</label>
+                `;
+                
+                optionsContainer.appendChild(optionDiv);
+            });
+            
+            updateSectionProgress();
+            updateSectionNavigation();
+        }
+
+        function selectAnswer(answerIndex) {
+            sectionAnswers[currentQuestionIndex] = answerIndex;
+            displayCurrentQuestion();
+        }
+
+        function nextQuestion() {
+            if (currentQuestionIndex < 19) {
+                currentQuestionIndex++;
+                displayCurrentQuestion();
+            }
+        }
+
+        function previousQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                displayCurrentQuestion();
+            }
+        }
+
+        function updateSectionProgress() {
+            const progress = ((currentQuestionIndex + 1) / 20) * 100;
+            document.getElementById('progress-bar').style.width = progress + '%';
+        }
+
+        function updateSectionNavigation() {
+            document.getElementById('prev-btn').disabled = currentQuestionIndex === 0;
+            
+            if (currentQuestionIndex === 19) {
+                document.getElementById('next-btn').classList.add('hidden');
+                document.getElementById('submit-section-btn').classList.remove('hidden');
+            } else {
+                document.getElementById('next-btn').classList.remove('hidden');
+                document.getElementById('submit-section-btn').classList.add('hidden');
+            }
+        }
+
+        function startSectionTimer() {
+            sectionTimer = setInterval(() => {
+                timeRemaining--;
+                const minutes = Math.floor(timeRemaining / 60);
+                const seconds = timeRemaining % 60;
+                document.getElementById('timer').textContent = 
+                    `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+                
+                if (timeRemaining <= 0) {
+                    clearInterval(sectionTimer);
+                    submitSection();
+                }
+            }, 1000);
+        }
+
+        function submitSection() {
+            clearInterval(sectionTimer);
+            
+            let correctAnswers = 0;
+            sectionAnswers.forEach((answer, index) => {
+                if (answer === moduleQuestions[currentSection][index].correct) {
+                    correctAnswers++;
+                }
+            });
+            
+            const percentage = Math.round((correctAnswers / 20) * 100);
+            const grade = getSectionGrade(percentage);
+            
+            // Store section results
+            sectionResults[currentSection] = {
+                correct: correctAnswers,
+                total: 20,
+                percentage: percentage,
+                grade: grade,
+                answers: [...sectionAnswers]
+            };
+            
+            // Update module progress
+            if (currentSection === moduleProgress.sectionsCompleted) {
+                moduleProgress.sectionsCompleted++;
+            }
+            moduleProgress.sectionScores[currentSection] = correctAnswers;
+            moduleProgress.totalCorrect = moduleProgress.sectionScores.reduce((a, b) => a + b, 0);
+            
+            // Show results
+            document.getElementById('quiz-interface').classList.add('hidden');
+            document.getElementById('section-results').classList.remove('hidden');
+            
+            document.getElementById('section-result-title').textContent = `${sectionTitles[currentSection]} Results`;
+            document.getElementById('section-score-display').textContent = percentage + '%';
+            document.getElementById('section-correct-answers').textContent = correctAnswers;
+            document.getElementById('section-total-answers').textContent = '20';
+            document.getElementById('section-grade-display').textContent = 'Grade: ' + grade;
+            
+            // Update next section button
+            const nextBtn = document.getElementById('next-section-btn');
+            if (currentSection < 4) {
+                nextBtn.style.display = 'inline-block';
+            } else {
+                nextBtn.style.display = 'none';
+                // Show final results if all sections completed
+                if (moduleProgress.sectionsCompleted === 5) {
+                    setTimeout(() => showFinalResults(), 2000);
+                }
+            }
+            
+            updateSectionDashboard();
+        }
+
+        function getSectionGrade(percentage) {
+            if (percentage >= 90) return 'A+';
+            if (percentage >= 85) return 'A';
+            if (percentage >= 80) return 'B+';
+            if (percentage >= 75) return 'B';
+            if (percentage >= 70) return 'C+';
+            if (percentage >= 65) return 'C';
+            if (percentage >= 60) return 'D';
+            return 'F';
+        }
+
+        function showSectionReview() {
+            document.getElementById('section-answer-review').classList.remove('hidden');
+            
+            const reviewContainer = document.getElementById('section-wrong-answers-list');
+            reviewContainer.innerHTML = '';
+            
+            let wrongCount = 0;
+            sectionAnswers.forEach((answer, index) => {
+                if (answer !== moduleQuestions[currentSection][index].correct) {
+                    wrongCount++;
+                    const reviewItem = document.createElement('div');
+                    reviewItem.className = 'border-2 border-red-200 rounded-2xl p-8 mb-6 bg-gradient-to-r from-red-50 to-pink-50';
+                    reviewItem.innerHTML = `
+                        <h5 class="font-bold text-2xl mb-4 text-red-800">Question ${index + 1}: ${moduleQuestions[currentSection][index].question}</h5>
+                        <p class="text-red-600 mb-3 font-semibold text-lg">Your answer: ${answer !== null ? String.fromCharCode(65 + answer) + '. ' + moduleQuestions[currentSection][index].options[answer] : 'Not answered'}</p>
+                        <p class="text-green-600 mb-4 font-semibold text-lg">Correct answer: ${String.fromCharCode(65 + moduleQuestions[currentSection][index].correct)}. ${moduleQuestions[currentSection][index].options[moduleQuestions[currentSection][index].correct]}</p>
+                        <div class="bg-white p-6 rounded-xl border-l-4 border-blue-500 shadow-lg">
+                            <p class="text-gray-800 text-lg"><strong>💡 Explanation:</strong> ${moduleQuestions[currentSection][index].explanation}</p>
+                        </div>
+                    `;
+                    reviewContainer.appendChild(reviewItem);
+                }
+            });
+            
+            if (wrongCount === 0) {
+                reviewContainer.innerHTML = '<div class="text-center py-20"><div class="text-8xl mb-6">🎉</div><p class="text-green-600 text-3xl font-bold mb-4">Perfect Score!</p><p class="text-gray-600 text-xl">You answered all questions correctly!</p></div>';
+            }
+        }
+
+        function retakeSection() {
+            currentQuestionIndex = 0;
+            sectionAnswers = new Array(20).fill(null);
+            timeRemaining = 1800;
+            
+            document.getElementById('section-results').classList.add('hidden');
+            document.getElementById('section-answer-review').classList.add('hidden');
+            document.getElementById('quiz-interface').classList.remove('hidden');
+            
+            startSectionTimer();
+            displayCurrentQuestion();
+        }
+
+        function proceedToNextSection() {
+            if (currentSection < 4) {
+                document.getElementById('section-results').classList.add('hidden');
+                document.getElementById('section-answer-review').classList.add('hidden');
+                document.getElementById('section-dashboard').classList.remove('hidden');
+                updateSectionDashboard();
+            }
+        }
+
+        function updateSectionDashboard() {
+            const sectionCards = document.querySelectorAll('.section-card');
+            
+            sectionCards.forEach((card, index) => {
+                const progressBar = card.querySelector('.section-progress');
+                const statusText = card.querySelector('p:last-child');
+                
+                if (index < moduleProgress.sectionsCompleted) {
+                    // Completed section
+                    card.className = `section-card bg-gradient-to-br ${sectionColors[index]} p-6 rounded-2xl text-white text-center cursor-pointer transform hover:scale-105 transition-all shadow-xl`;
+                    card.onclick = () => startSection(index);
+                    progressBar.style.width = '100%';
+                    statusText.textContent = `${moduleProgress.sectionScores[index]}/20 completed`;
+                } else if (index === moduleProgress.sectionsCompleted) {
+                    // Current available section
+                    card.className = `section-card bg-gradient-to-br ${sectionColors[index]} p-6 rounded-2xl text-white text-center cursor-pointer transform hover:scale-105 transition-all shadow-xl`;
+                    card.onclick = () => startSection(index);
+                    const progress = sectionResults[index] ? (sectionResults[index].correct / 20) * 100 : 0;
+                    progressBar.style.width = progress + '%';
+                    statusText.textContent = sectionResults[index] ? `${sectionResults[index].correct}/20 completed` : '0/20 completed';
+                } else {
+                    // Locked section
+                    card.className = 'section-card bg-gradient-to-br from-gray-400 to-gray-500 p-6 rounded-2xl text-white text-center cursor-not-allowed opacity-75';
+                    card.onclick = null;
+                    progressBar.style.width = '0%';
+                    statusText.textContent = '🔒 Locked';
+                }
+            });
+        }
+
+        function showFinalResults() {
+            document.getElementById('section-results').classList.add('hidden');
+            document.getElementById('final-results').classList.remove('hidden');
+            
+            // Update individual section scores
+            for (let i = 0; i < 5; i++) {
+                document.getElementById(`final-section-${i + 1}`).textContent = `${moduleProgress.sectionScores[i]}/20`;
+            }
+            
+            // Calculate overall results
+            const overallPercentage = Math.round((moduleProgress.totalCorrect / 100) * 100);
+            const overallGrade = getSectionGrade(overallPercentage);
+            
+            document.getElementById('overall-score').textContent = overallPercentage + '%';
+            document.getElementById('overall-correct').textContent = moduleProgress.totalCorrect;
+            document.getElementById('overall-grade').textContent = 'Final Grade: ' + overallGrade;
+        }
+
+        function resetModule() {
+            moduleProgress = {
+                sectionsCompleted: 0,
+                totalCorrect: 0,
+                sectionScores: [0, 0, 0, 0, 0]
+            };
+            sectionResults = [];
+            currentSection = 0;
+            
+            document.getElementById('final-results').classList.add('hidden');
+            document.getElementById('section-dashboard').classList.remove('hidden');
+            updateSectionDashboard();
+        }
+
+        function resetQuizInterface() {
+            clearInterval(sectionTimer);
+            document.getElementById('section-dashboard').classList.remove('hidden');
+            document.getElementById('quiz-interface').classList.add('hidden');
+            document.getElementById('section-results').classList.add('hidden');
+            document.getElementById('section-answer-review').classList.add('hidden');
+            document.getElementById('final-results').classList.add('hidden');
+        }
+
+        // Initialize the application
+        showSection('home');
+        updateSectionDashboard();
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9723cee232627eca',t:'MTc1NTcxMzAxNC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
